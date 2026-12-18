@@ -1,0 +1,19 @@
+[
+    {
+        "appointment_id": 1,
+        "patient": {
+            "patient_id": 1,
+            "name": "adi",
+            "age": 22,
+            "phone": "9175750567"
+        },
+        "doctor": {
+            "doctor_id": 1,
+            "name": "poojara sir",
+            "specialization": "physician"
+        },
+        "date": "2026-12-20",
+        "time": "12:30",
+        "status": "Booked"
+    }
+]
